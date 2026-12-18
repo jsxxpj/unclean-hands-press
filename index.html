@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unclean Hands: press kit</title>
+<meta name="description" content="Press kit for Unclean Hands, a PS1-style horror card game: facts, trailer, screenshots, logos and contact.">
+<meta property="og:title" content="Unclean Hands: press kit">
+<meta property="og:description" content="You play cards against a bathhouse spirit after midnight. It cheats. A wrong call costs you a finger.">
+<meta property="og:image" content="https://jsxxpj.github.io/unclean-hands-press/assets/capsule_en.png">
+<meta property="og:url" content="https://jsxxpj.github.io/unclean-hands-press/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jsxxpj.github.io/unclean-hands-press/">
+<link rel="alternate" hreflang="ru" href="ru/">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/YesevaOne-400.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Yeseva;src:url(assets/YesevaOne-400.ttf);font-display:swap}
+@font-face{font-family:Golos;src:url(assets/GolosText-500.ttf);font-display:swap;font-weight:500}
+:root{--soot:#1d130d;--log:#2e1e14;--pine:#c79552;--flame:#f4c95a;--paper:#ece4d1;--ink:#22170f;--red:#9e1f1b;--steam:#86bdb4;--rule:#b9ac90}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 1.0625rem/1.6 Golos,system-ui,sans-serif}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid #14564e;outline-offset:3px}
+.hud :focus-visible,.hero :focus-visible,footer :focus-visible{outline-color:var(--steam)}
+h1,h2,h3{font-family:Yeseva,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+.wrap{width:min(72rem,100% - 2.5rem);margin-inline:auto}
+
+.hud{position:sticky;top:0;z-index:5;background:var(--soot);color:var(--paper);font-size:.875rem}
+.hud .wrap{display:flex;gap:1rem;align-items:center;min-height:3rem}
+.hud .links{display:flex;gap:1.25rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none;min-width:0}
+.hud .links::-webkit-scrollbar{display:none}
+.hud .lang{flex:none}
+.hud a{text-decoration:none;opacity:.78;padding:.75rem 0}
+.hud a:hover,.hud a[aria-current]{opacity:1;color:var(--flame)}
+.hud .name{font-family:Yeseva,serif;font-size:1.0625rem;opacity:1;color:var(--flame);margin-right:auto;white-space:nowrap}
+.hud .lang{border:1px solid #6b5846;padding:.25rem .625rem;opacity:1}
+
+.hero{position:relative;background:var(--soot);color:var(--paper);overflow:hidden}
+.hero .art{position:absolute;top:0;right:0;width:62%;height:100%;object-fit:cover;object-position:50% 40%;image-rendering:pixelated}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to right,var(--soot) 38%,rgba(29,19,13,.6) 52%,transparent 70%);pointer-events:none}
+.hero .over{position:relative;z-index:1;padding:5.5rem 0 4rem}
+.hero .over .wrap>*{max-width:33rem}
+.hero .over .wrap>.keys{max-width:40rem}
+.hero h1{font-size:clamp(3rem,7.2vw,6rem);color:var(--flame);-webkit-text-stroke:2px #3a1508;paint-order:stroke fill;text-shadow:0 .06em 0 #3a1508;letter-spacing:.01em}
+.hero p{max-width:34rem;margin:.75rem 0 1.5rem;font-size:1.1875rem;line-height:1.45}
+.keys{display:flex;flex-wrap:wrap;gap:.625rem}
+.key{font-family:Yeseva,serif;font-size:1.125rem;text-decoration:none;padding:.5rem 1.375rem .5625rem;background:#33231a;color:var(--paper);border:2px solid #0e0906;box-shadow:inset 0 0 0 1px #6b5846;transition:transform .12s}
+.key:hover{transform:translateY(-2px)}
+.key:active{transform:translateY(1px)}
+.key.call{background:var(--red);box-shadow:inset 0 0 0 1px #d0544a;color:#fff3df}
+.kitnote{font-size:.875rem;opacity:.7;margin:.875rem 0 0}
+
+.sheet{display:grid;grid-template-columns:19rem 1fr;gap:4rem;padding:4.5rem 0 5rem}
+.facts{align-self:start;position:sticky;top:4rem;max-height:calc(100vh - 4.5rem);overflow-y:auto;scrollbar-width:thin}
+.facts h2{font-size:1.75rem;margin-bottom:1rem}
+.facts dl{margin:0;border-top:2px solid var(--ink)}
+.facts div{padding:.4375rem 0;border-bottom:1px solid var(--rule)}
+.facts dt{font-size:.8125rem;color:#6a5a48}
+.facts dd{margin:0}
+.body section+section{margin-top:4.5rem}
+.body h2{font-size:clamp(2rem,4vw,2.875rem);margin-bottom:1.25rem}
+.body p{max-width:38rem;margin:0 0 1rem}
+.note{font-size:.9375rem;color:#6a5a48}
+video{width:100%;background:#000;border:2px solid var(--ink)}
+.dl{display:inline-block;margin-top:.75rem}
+
+.spirits{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.75rem 1.5rem}
+.spirits img{aspect-ratio:16/9;object-fit:cover;object-position:50% 20%;width:100%;border:2px solid var(--ink)}
+.spirits h3{font-size:1.375rem;margin:.75rem 0 .125rem}
+.spirits p{margin:0;font-size:1rem;line-height:1.45}
+
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.shots a{display:block;border:2px solid var(--ink);background:var(--soot)}
+.shots a:first-child{grid-column:span 3}
+.shots img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:opacity .15s}
+.shots a:hover img{opacity:.82}
+.files{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.files a{display:block;text-decoration:none}
+.files img{background:var(--soot);border:2px solid var(--ink);aspect-ratio:16/9;object-fit:contain;width:100%}
+.files span{display:block;margin-top:.375rem;text-decoration:underline;font-size:.9375rem}
+.mail{font-family:Yeseva,serif;font-size:clamp(1.375rem,3.4vw,2.125rem);overflow-wrap:anywhere}
+.chan{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;list-style:none;padding:0;margin:0}
+.chan a,.note a{display:inline-block;padding:.25rem 0}
+footer{background:var(--soot);color:var(--paper);padding:1.5rem 0;font-size:.875rem}
+footer span{opacity:.7}
+
+@media (max-width:56rem){
+  .sheet{grid-template-columns:1fr;gap:3rem;padding:3rem 0 3.5rem}
+  .facts{position:static;max-height:none;overflow:visible}
+  .facts dl{display:grid;grid-template-columns:1fr 1fr;column-gap:1.5rem}
+  .hero .art{position:static;width:100%;height:20rem}
+  .hero::after{background:linear-gradient(to top,var(--soot) 0,transparent 45%);bottom:auto;height:20rem}
+  .hero .over{padding:0 0 2.5rem;margin-top:-3.5rem}
+}
+@media (max-width:36rem){
+  .spirits,.files{grid-template-columns:1fr}
+  .shots{grid-template-columns:1fr 1fr}
+  .shots a:first-child{grid-column:span 2}
+  .hero .art,.hero::after{height:15rem}
+  .hud .name{display:none}
+  .hud .links{margin-right:auto}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.key{transition:none}}
+</style>
+</head>
+<body>
+<nav class="hud" aria-label="Unclean Hands"><div class="wrap">
+<a class="name" href="#top">Unclean Hands</a><span class="links"><a href="#facts">Facts</a><a href="#about">About</a><a href="#trailer">Trailer</a><a href="#spirits">Spirits</a><a href="#shots">Screenshots</a><a href="#made">Studio</a><a href="#contact">Contact</a></span>
+<a class="lang" href="ru/" lang="ru" hreflang="ru">Русский</a>
+</div></nav>
+<header class="hero" id="top">
+<img class="art" src="assets/key_art_lo.png" alt="" width="768" height="248">
+<div class="over"><div class="wrap">
+<h1>Unclean Hands</h1>
+<p>You play cards against a bathhouse spirit after midnight. It cheats. A wrong call costs you a finger.</p>
+<div class="keys">
+<a class="key call" href="assets/unclean-hands-press-kit.zip" download>Download press kit</a>
+<a class="key" href="https://store.steampowered.com/app/5468120/Unclean_Hands/?utm_source=press">Steam page</a>
+<a class="key" href="https://store.steampowered.com/app/5472440/?utm_source=press">Free demo</a>
+</div>
+<p class="kitnote">Zip, 55 MB: screenshots in English and Russian, logos, key art, fact sheet</p>
+</div></div>
+</header>
+<main class="wrap sheet">
+<aside class="facts" id="facts"><h2>Facts</h2><dl><div><dt>Developer and publisher</dt><dd>Two Liars</dd></div><div><dt>Release</dt><dd>January 29, 2027</dd></div><div><dt>Platform</dt><dd>Windows, Steam</dd></div><div><dt>Price</dt><dd>$4.99, 20% off during launch week</dd></div><div><dt>Players</dt><dd>Solo, or 2 to 4 online</dd></div><div><dt>Genre</dt><dd>Horror card game</dd></div><div><dt>A night takes</dt><dd>20 to 30 minutes</dd></div><div><dt>Languages</dt><dd>English and Russian</dd></div><div><dt>Interface</dt><dd>9 more languages</dd></div><div><dt>Engine</dt><dd>Godot 4</dd></div><div><dt>Demo</dt><dd>Free on Steam now</dd></div></dl></aside>
+<div class="body">
+<section id="about"><h2>What the game is</h2><p>Unclean Hands is a PS1-style horror card game. You sit in a bathhouse after midnight and play Durak against a spirit from Slavic folklore, and the spirit cheats.</p><p>Spot the trick and hit GOTCHA: the spirit pays with a finger. Call it wrong and the finger is yours. When the spirit looks away, a bar runs down over the table. That is your window to cheat back: hide a card in the birch broom, throw in a card of the wrong rank, or beat an attack with the wrong card.</p><p>Durak is the classic Russian card game. There are 36 cards. You beat each attack with a higher card of the same suit or a trump, or you pick the cards up. Whoever is left holding cards is the fool.</p><p>A night is three tables in a row. Between tables you pick one of 20 amulets. Win a night and a harder one opens: eight nights, each with one new rule, up to the Devil&#x27;s Night.</p><p>Up to four players can sit at one table through Steam. The spirit cheats against everyone, and you can call GOTCHA on it or on each other.</p></section>
+<section id="trailer"><h2>Trailer</h2>
+<video controls preload="none" poster="assets/trailer_en.jpg" width="1280" height="720"><source src="assets/trailer_en.mp4" type="video/mp4"></video>
+<p class="note">Gameplay trailer, 38 seconds. <a href="assets/trailer_en.mp4" download>Download the trailer (MP4, 720p)</a></p></section>
+<section id="spirits"><h2>Every spirit has its own trick</h2><ul class="spirits"><li><img src="assets/shots/07_bannik_watching_en.jpg" alt="" loading="lazy" width="960" height="540"><h3>The Bannik</h3><p>slips a false card into the beaten pile through the steam.</p></li><li><img src="assets/shots/02_kikimora_cheat_en.jpg" alt="" loading="lazy" width="960" height="540"><h3>The Kikimora</h3><p>throws a card from her sleeve.</p></li><li><img src="assets/shots/12_baba_yaga_cheat_en.jpg" alt="" loading="lazy" width="960" height="540"><h3>Baba Yaga</h3><p>swaps the trump card under the deck while her black cat watches you.</p></li><li><img src="assets/shots/10_leshy_cheat_en.jpg" alt="" loading="lazy" width="960" height="540"><h3>The Leshy</h3><p>covers your card with one of the wrong suit and hides it under a fallen leaf.</p></li><li><img src="assets/shots/11_domovoy_cheat_en.jpg" alt="" loading="lazy" width="960" height="540"><h3>The Domovoy</h3><p>swaps his worst card for your best one under the table.</p></li><li><img src="assets/shots/13_mavka_cheat_en.jpg" alt="" loading="lazy" width="960" height="540"><h3>The Mavka</h3><p>fishes the best card out of the beaten pile and drowns her worst one in its place.</p></li><li><img src="assets/shots/15_likho_cheat_en.jpg" alt="" loading="lazy" width="960" height="540"><h3>Likho the One-Eyed</h3><p>dozes. Wake it with your cheating and it opens its one eye on your hand.</p></li><li><img src="assets/shots/14_chert_cheat_en.jpg" alt="" loading="lazy" width="960" height="540"><h3>The Devil</h3><p>keeps the bank at a fourth table on the Devil&#x27;s Night.</p></li></ul></section>
+<section id="shots"><h2>Screenshots</h2><p class="note">1920×1080 PNG. Click one to open the full file.</p><div class="shots"><a href="assets/shots/01_gotcha_en.png"><img src="assets/shots/01_gotcha_en.jpg" alt="Unclean Hands: the player calls GOTCHA on the Bannik" loading="lazy" width="960" height="540"></a><a href="assets/shots/02_kikimora_cheat_en.png"><img src="assets/shots/02_kikimora_cheat_en.jpg" alt="Unclean Hands: the Kikimora throws a card from her sleeve" loading="lazy" width="960" height="540"></a><a href="assets/shots/03_bannik_window_en.png"><img src="assets/shots/03_bannik_window_en.jpg" alt="Unclean Hands: the Bannik turns away, the cheating window is open" loading="lazy" width="960" height="540"></a><a href="assets/shots/04_caught_en.png"><img src="assets/shots/04_caught_en.jpg" alt="Unclean Hands: the player is caught cheating" loading="lazy" width="960" height="540"></a><a href="assets/shots/06_kikimora_window_en.png"><img src="assets/shots/06_kikimora_window_en.jpg" alt="Unclean Hands: the Kikimora spins, the cheating window is open" loading="lazy" width="960" height="540"></a><a href="assets/shots/07_bannik_watching_en.png"><img src="assets/shots/07_bannik_watching_en.jpg" alt="Unclean Hands: the Bannik watches the table" loading="lazy" width="960" height="540"></a><a href="assets/shots/09_ladder_en.png"><img src="assets/shots/09_ladder_en.jpg" alt="Unclean Hands: the ladder of eight nights" loading="lazy" width="960" height="540"></a><a href="assets/shots/10_leshy_cheat_en.png"><img src="assets/shots/10_leshy_cheat_en.jpg" alt="Unclean Hands: the Leshy covers a card with a leaf" loading="lazy" width="960" height="540"></a><a href="assets/shots/11_domovoy_cheat_en.png"><img src="assets/shots/11_domovoy_cheat_en.jpg" alt="Unclean Hands: the Domovoy swaps cards under the table" loading="lazy" width="960" height="540"></a><a href="assets/shots/12_baba_yaga_cheat_en.png"><img src="assets/shots/12_baba_yaga_cheat_en.jpg" alt="Unclean Hands: Baba Yaga and her black cat" loading="lazy" width="960" height="540"></a><a href="assets/shots/13_mavka_cheat_en.png"><img src="assets/shots/13_mavka_cheat_en.jpg" alt="Unclean Hands: the Mavka reaches into the beaten pile" loading="lazy" width="960" height="540"></a><a href="assets/shots/14_chert_cheat_en.png"><img src="assets/shots/14_chert_cheat_en.jpg" alt="Unclean Hands: the Devil at the fourth table" loading="lazy" width="960" height="540"></a><a href="assets/shots/15_likho_cheat_en.png"><img src="assets/shots/15_likho_cheat_en.jpg" alt="Unclean Hands: Likho opens its one eye" loading="lazy" width="960" height="540"></a></div></section>
+<section id="logos"><h2>Logo and key art</h2><ul class="files"><li><a href="assets/logo_en.png"><img src="assets/logo_en.png" alt="" loading="lazy"><span>Logo, PNG</span></a></li><li><a href="assets/key_art.png"><img src="assets/key_art_th.jpg" alt="" loading="lazy"><span>Key art, 3840×1240 PNG</span></a></li><li><a href="assets/capsule_en.png"><img src="assets/capsule_en.png" alt="" loading="lazy"><span>Capsule, PNG</span></a></li></ul></section>
+<section id="made"><h2>The studio</h2><p>Two Liars is a small independent studio. Unclean Hands is its first game on Steam.</p></section>
+<section id="use"><h2>Videos and streams</h2><p>You may stream the game and the demo, record them and monetize the videos. No permission is needed.</p></section>
+<section id="contact"><h2>Contact</h2><p>Keys, questions and interviews:</p>
+<p><a class="mail" href="mailto:stasplot121@gmail.com">stasplot121@gmail.com</a></p><p class="note">Full-game keys go out before release. Tell us where you publish.</p>
+<ul class="chan"><li><a href="https://store.steampowered.com/app/5468120/Unclean_Hands/?utm_source=press">Steam</a></li><li><a href="https://www.youtube.com/@twoliars">YouTube</a></li><li><a href="https://t.me/twoliars">Telegram</a></li><li><a href="https://www.tiktok.com/@twoliarsgames">TikTok</a></li><li><a href="https://vk.com/twoliars">VK</a></li></ul></section>
+</div>
+</main>
+<footer><div class="wrap"><span>© 2026 Two Liars</span></div></footer>
+<script>
+const links=[...document.querySelectorAll('.hud a[href^="#"]')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.hash==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-30% 0px -60% 0px'});
+links.forEach(a=>{const s=document.querySelector(a.hash);if(s)io.observe(s)});
+</script>
+</body>
+</html>
